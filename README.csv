@@ -1,0 +1,12 @@
+Item,Details
+Project,E-commerce Sales & Customer Analytics
+Purpose,Reconstructed cleaned deliverables from the original project source dataset ZIP found in the file library.
+Important,Synthetic learning data only. Do not describe these records as real customer/business data.
+Cleaning policy,Removed exact full-row duplicates only; standardized city whitespace/casing; parsed valid date fields; retained missing values and anomalies rather than guessing.
+Orders,Invalid order_date values are blank after parsing and recorded in Data_Quality_Log. Missing ship_date values remain blank.
+Order Items,Negative quantities and missing sales_amount values remain unchanged/blank for investigation.
+Products / Returns,No duplicate rows or missing values were identified in the source inspection.
+Data grain,Customers: one row per customer; Orders: one row per order; Order_Items: one row per order line; Products: one row per product; Returns: one row per return.
+Counts after cleaning,"Customers: 350; Orders: 2,200; Products: 21; Order_Items: 4,446; Returns: 107"
+Source,Ecommerce_Data_Analyst_Portfolio_Dataset.zip (raw source files).
+Compatibility,These are cleaned deliverables; compare table columns and row counts with the existing SQL Server tables before replacing or re-importing anything. Existing SQL and Power BI files were not changed.
