@@ -1,44 +1,47 @@
-# E-Commerce Sales & Customer Analytics
+# E-commerce Sales & Customer Analytics
+
+An end-to-end data analytics project using Excel, SQL Server, and Power BI to clean, analyze, and visualize e-commerce sales and customer data.
 
 ## Project Overview
-This project analyzes e-commerce sales and customer data to understand business performance, identify sales trends, evaluate product performance, and generate actionable business insights.
-
-The goal is to transform raw data into meaningful insights that support better business decisions.
+This project explores sales performance, customer behavior, product performance, and returns across five related datasets: customers, orders, order items, products, and returns. The workflow moves from data cleaning and validation in Excel to SQL-based analysis and an interactive Power BI dashboard.
 
 ## Tools & Technologies
-- **Microsoft Excel:** Data cleaning and preprocessing
-- **SQL Server:** Data analysis and querying
-- **Power BI:** Interactive dashboard development
+- Microsoft Excel — data cleaning, validation, duplicate and missing-value checks
+- SQL Server — joins, aggregations, GROUP BY, HAVING, CTEs, subqueries, and window functions
+- Power BI — data modelling, relationships, DAX measures, KPI cards, charts, and slicers
 
 ## Project Workflow
+1. Data preparation: reviewed five datasets for missing values, duplicates, data types, and consistency using Excel.
+2. SQL analysis: queried the related tables to investigate customer, product, sales, and returns performance.
+3. Dashboard development: connected the prepared data in Power BI, created relationships and DAX measures, and built an interactive dashboard.
 
-### 1. Data Cleaning – Excel
-- Checked and handled missing values.
-- Identified and removed duplicate records.
-- Checked data types and data consistency.
-- Prepared datasets for SQL analysis.
+## Dashboard Metrics
+The dashboard is designed to monitor total sales, total profit, orders, customers, and returns, with charts and slicers for exploring performance.
 
-### 2. Data Analysis – SQL Server
-- Used SQL joins to combine multiple tables.
-- Applied aggregate functions such as SUM, COUNT, and AVG.
-- Used GROUP BY and HAVING for business analysis.
-- Used CTEs and subqueries to answer analytical questions.
-- Analyzed customer, product, sales, and return performance.
+## Business Questions Explored
+- Which customers contribute the most sales?
+- How does sales and profit performance vary by product and category?
+- How do sales trends change over time?
+- Which products or categories have higher returns?
+- What do customer and order patterns reveal about business performance?
 
-### 3. Dashboard Development – Power BI
-- Connected SQL Server data to Power BI.
-- Created data relationships.
-- Developed DAX measures and KPIs.
-- Designed interactive dashboards with slicers and charts.
+## Repository Contents
+- ecommerce_data.xlsx — Excel dataset with the source data
+- ecommers project.sql — SQL script for analysis queries
+- ecommers_analysis.pbix — Power BI report file
+- dashboard screenshort.png — dashboard screenshot
+- README.csv — additional documentation file
 
-## Key Business Metrics
-- Total Revenue
-- Total Profit
-- Total Orders
-- Total Customers
-- Total Returns
+## How to Explore
+1. Review the Excel workbook to understand the source datasets and cleaning checks.
+2. Open the SQL script in SQL Server Management Studio and run the analysis queries against the imported tables.
+3. Open the `.pbix` file in Power BI Desktop to explore the dashboard and interact with its slicers.
 
-## Business Analysis
-- Monthly sales trends.
-- Revenue and profit by product category.
-- Top-performing products
+## Notes
+This is a portfolio project demonstrating an end-to-end analytics workflow. Specific numerical business findings are intentionally not stated here until they are verified directly from the project data.
+
+## Author
+Kantam Durga Prasad
+
+- LinkedIn: https://www.linkedin.com/in/durgaprasad-kantam-b0b1a040b/
+- GitHub: https://github.com/Durgaprasad-11
