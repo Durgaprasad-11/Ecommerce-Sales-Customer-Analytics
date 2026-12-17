@@ -18,6 +18,17 @@ This project explores sales performance, customer behavior, product performance,
 ## Dashboard Metrics
 The dashboard is designed to monitor total sales, total profit, orders, customers, and returns, with charts and slicers for exploring performance.
 
+## Dashboard KPI Snapshot
+The following values are displayed on the dashboard screenshot (`dashboard screenshort.png`) and have not been independently recalculated from source data:
+
+- Total Revenue: 92.80M
+- Total Profit: 27.47M
+- Total Orders: approximately 2K
+- Total Customers: 350
+- Total Returns: 107
+
+> Note: Which category is highest, top customer, best month, and most common return reason are not reported until SQL result outputs are checked.
+
 ## Business Questions Explored
 - Which customers contribute the most sales?
 - How does sales and profit performance vary by product and category?
@@ -38,7 +49,7 @@ The dashboard is designed to monitor total sales, total profit, orders, customer
 3. Open the `.pbix` file in Power BI Desktop to explore the dashboard and interact with its slicers.
 
 ## Notes
-This is a portfolio project demonstrating an end-to-end analytics workflow. Specific numerical business findings are intentionally not stated here until they are verified directly from the project data.
+This is a portfolio project demonstrating an end-to-end analytics workflow.
 
 ## Author
 Kantam Durga Prasad
